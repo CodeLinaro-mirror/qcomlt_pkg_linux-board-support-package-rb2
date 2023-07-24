@@ -1,0 +1,14 @@
+Source: linux-board-support-package-rb2
+Section: non-free/kernel
+Priority: optional
+Maintainer: Dmitry Baryshkov <dmitry.baryshkov@linaro.org>
+Standards-Version: 4.5.1
+Build-Depends: unzip, debhelper-compat (= 12)
+Vcs-Browser: https://git.linaro.org/landing-teams/working/qualcomm/pkg/linux-board-support-package-rb1.git
+
+Package: firmware-qcom-rb2
+Architecture: all
+Depends: ${misc:Depends}, firmware-qcom-soc
+Description: Binary firmware for various Qualcomm drivers used on Robotics RB1
+ This package contains the binary firmware for the QRB2210, which is the main
+ SoC on the Robotics RB1.

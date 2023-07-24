@@ -1,0 +1,5 @@
+linux-board-support-package-rb2 (1:20230724-v1+linaro1) unstable; urgency=medium
+
+  * New package, firmware for Qualcomm RB2 platform.
+
+ -- Dmitry Baryshkov <dmitry.baryshkov@linaro.org>  Mon, 24 Jul 2023 17:49:24 +0300

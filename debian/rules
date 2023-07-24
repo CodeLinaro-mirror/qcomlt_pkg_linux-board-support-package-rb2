@@ -1,0 +1,25 @@
+#!/usr/bin/make -f
+SHELL := sh -e
+VERSION := $(shell dpkg-parsechangelog -SVersion | sed -e 's/^[0-9]\+://g'  -e 's/+linaro.*//g')
+
+UPSTREAM_SOURCE = RB2_firmware
+DIR_ORIG = $(UPSTREAM_SOURCE)_$(VERSION)
+ZIP_ORIG = $(UPSTREAM_SOURCE)_$(VERSION).zip
+
+override_dh_auto_build:
+	mkdir -p $(DIR_ORIG)
+	unzip -q $(ZIP_ORIG) -d $(DIR_ORIG)
+	cp ./$(DIR_ORIG)/LICENSE.qcom.txt debian/copyright
+	gcc -O debian/pil-squasher.c -o pil-squasher
+	./pil-squasher $(DIR_ORIG)/13-adsp_split/adsp.mbn $(DIR_ORIG)/13-adsp_split/adsp.mdt
+	./pil-squasher $(DIR_ORIG)/10-cdsp_split/cdsp.mbn $(DIR_ORIG)/10-cdsp_split/cdsp.mdt
+	./pil-squasher $(DIR_ORIG)/34-modem/modem.mbn $(DIR_ORIG)/34-modem/modem.mdt
+	./pil-squasher $(DIR_ORIG)/11-adreno-fw/a610_zap.mbn $(DIR_ORIG)/11-adreno-fw/a610_zap.mdt
+
+override_dh_auto_clean:
+	if [ -d $(DIR_ORIG) ] ; then chmod u+w $(DIR_ORIG) -R ; fi
+	rm -rf pil-squasher
+	rm -rf $(DIR_ORIG)
+
+%:
+	dh $@
