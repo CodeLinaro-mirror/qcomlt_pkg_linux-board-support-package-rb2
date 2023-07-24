@@ -1,9 +1,9 @@
-# aDSP
 RB2_firmware_*/13-adsp_split/adsp.mbn lib/firmware/qcom/qrb4210/
 RB2_firmware_*/10-cdsp_split/cdsp.mbn lib/firmware/qcom/qrb4210/
 RB2_firmware_*/34-modem/modem.mbn lib/firmware/qcom/qrb4210/
 RB2_firmware_*/23-jsn/* lib/firmware/qcom/qrb4210/
 RB2_firmware_*/11-adreno-fw/a610_zap.mdt lib/firmware/qcom/qrb2210/
 RB2_firmware_*/11-adreno-fw/a630_sqe.fw lib/firmware/qcom/
+RB2_firmware_*/wlanmdsp.mbn lib/firmware/qcom/qrb2210/
 # DSP fs image
 RB2_firmware_*/04-dspso/dspso.bin lib/firmware/qcom/qrb4210/

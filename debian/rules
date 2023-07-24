@@ -15,6 +15,7 @@ override_dh_auto_build:
 	./pil-squasher $(DIR_ORIG)/10-cdsp_split/cdsp.mbn $(DIR_ORIG)/10-cdsp_split/cdsp.mdt
 	./pil-squasher $(DIR_ORIG)/34-modem/modem.mbn $(DIR_ORIG)/34-modem/modem.mdt
 	./pil-squasher $(DIR_ORIG)/11-adreno-fw/a610_zap.mbn $(DIR_ORIG)/11-adreno-fw/a610_zap.mdt
+	mcopy -i $(DIR_ORIG)/06-non-hlos/NON-HLOS.bin ::/image/wlanmdsp.mbn $(DIR_ORIG)/wlanmdsp.mbn
 
 override_dh_auto_clean:
 	if [ -d $(DIR_ORIG) ] ; then chmod u+w $(DIR_ORIG) -R ; fi
