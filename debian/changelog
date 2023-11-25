@@ -1,3 +1,9 @@
+linux-board-support-package-rb2 (1:20231124-v4+linaro1) unstable; urgency=medium
+
+  * Update to the Post-CS6 firmware release
+
+ -- Dmitry Baryshkov <dbaryshkov@gmail.com>  Sat, 25 Nov 2023 06:00:52 +0200
+
 linux-board-support-package-rb2 (1:20230724-v1+linaro4) unstable; urgency=medium
 
   * d/firmware-qcom-rb2.install: use a610_zap.mbn instead of .mdt file
