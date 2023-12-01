@@ -1,3 +1,9 @@
+linux-board-support-package-rb2 (1:20231124-v4+linaro4) unstable; urgency=medium
+
+  * d/firmware-qcom-rb2.postinst,postrm: keep scripts to remove a630_sqe diver
+
+ -- Dmitry Baryshkov <dbaryshkov@gmail.com>  Fri, 01 Dec 2023 13:46:49 +0200
+
 linux-board-support-package-rb2 (1:20231124-v4+linaro3) unstable; urgency=medium
 
   * d/firmware-qcom-rb2.*: drop the a630_sqe.fw
