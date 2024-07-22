@@ -1,3 +1,9 @@
+linux-board-support-package-rb2 (1:20231124-v4+linaro5) unstable; urgency=medium
+
+  * Don't include firmware that is a part of firmware-qcom-soc
+
+ -- Dmitry Baryshkov <dbaryshkov@gmail.com>  Tue, 23 Jul 2024 01:08:48 +0300
+
 linux-board-support-package-rb2 (1:20231124-v4+linaro4) unstable; urgency=medium
 
   * d/firmware-qcom-rb2.postinst,postrm: keep scripts to remove a630_sqe diver
